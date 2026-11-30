@@ -1,14 +1,6 @@
 ---
 name: ndb-systems-aix-deeptwin
-description: 이재열 서울대 명예교수의 [문제 정의-패턴-해결책-시스템 개선] 빙산 프레임워크와 LLM-Wiki 온톨로지, 최선종 대표원장 Deep Twin을 결합한 남양주백병원(NDB) 전용 Tier 3 Neuro-Symbolic 병원경영·AI 거버넌스(AX) 의사결정 스킬.
-version: 2.0.0
-architecture: INSA-3-Layer (Neural Parsing + Symbolic Verification + Immune Rollback + 0-Dependency SQLite Ontology)
-domain: Hospital Management, Clinical AX Governance, Institutional Second Brain
-owner: 남양주백병원 (NDB)
-references:
-  - references/llmwiki_systems_aix_ontology.md
-  - references/neurosymbolic_systems_aix_engine.py
-  - tests/test_systems_aix_deeptwin.py
+description: "이재열 서울대 명예교수의 [문제 정의–패턴–해결책–시스템 개선] 빙산 프레임워크와 LLM-Wiki 온톨로지, 최선종 대표원장 Deep Twin을 결합한 남양주백병원(NDB) 전용 Tier 3 Neuro-Symbolic 병원경영·AI 거버넌스(AX) 의사결정 스킬."
 ---
 
 # NDB Systems AIX Deep Twin (`ndb-systems-aix-deeptwin`)
